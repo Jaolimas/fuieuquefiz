@@ -293,8 +293,7 @@
       totalsText +
       "\n\nPedido feito pelo site FuiEuQueFiz. Prazo de produção e frete serão confirmados por peça.";
 
-    // TODO: substituir 5500000000000 pelo número real do WhatsApp da loja (mesmo número usado no hero de index.html)
-    var url = "https://wa.me/5500000000000?text=" + encodeURIComponent(message);
+    var url = "https://wa.me/5519992770299?text=" + encodeURIComponent(message);
     window.open(url, "_blank", "noopener");
   }
 

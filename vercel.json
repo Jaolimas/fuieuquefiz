@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/sobre.html",
+      "destination": "/servicos.html",
+      "permanent": false
+    }
+  ]
+}
